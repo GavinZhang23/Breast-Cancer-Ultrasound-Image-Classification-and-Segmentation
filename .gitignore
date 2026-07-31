@@ -1,1 +1,26 @@
 *:Zone.Identifier
+
+# Windows metadata
+*:Zone.Identifier
+Thumbs.db
+desktop.ini
+
+# Python / Jupyter cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Large model files and datasets
+*.h5
+*.keras
+*.pth
+*.pt
+*.ckpt
+data/
+dataset/
+datasets/
